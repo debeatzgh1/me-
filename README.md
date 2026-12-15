@@ -313,12 +313,12 @@
     function openFirebaseNode() {
         // Using the same openLink/openFrame logic we built for your Hub
         if (typeof openLink === "function") {
-            openLink('https://appdistribution.firebase.dev/i/dc2da2d4d3766b8a');
+            openLink('https://a4b45e9212e142d58780cdadee65af5b.elf.site');
         } else if (typeof openFrame === "function") {
             openFrame('https://a4b45e9212e142d58780cdadee65af5b.elf.site');
         } else {
             // Fallback for standalone use
-            window.open('https://appdistribution.firebase.dev/i/dc2da2d4d3766b8a', '_blank');
+            window.open('https://a4b45e9212e142d58780cdadee65af5b.elf.site', '_blank');
         }
     }
 </script>
