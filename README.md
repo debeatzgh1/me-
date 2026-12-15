@@ -218,7 +218,7 @@
         position: fixed;
         bottom: 25px;
         left: 25px; /* Positioned left to avoid clashing with the 'Suggest' button */
-        width: 180px;
+        width: 140px;
         height: 42px;
         background: rgba(10, 10, 12, 0.85);
         backdrop-filter: blur(12px);
@@ -315,7 +315,7 @@
         if (typeof openLink === "function") {
             openLink('https://appdistribution.firebase.dev/i/dc2da2d4d3766b8a');
         } else if (typeof openFrame === "function") {
-            openFrame('https://appdistribution.firebase.dev/i/dc2da2d4d3766b8a');
+            openFrame('https://a4b45e9212e142d58780cdadee65af5b.elf.site');
         } else {
             // Fallback for standalone use
             window.open('https://appdistribution.firebase.dev/i/dc2da2d4d3766b8a', '_blank');
