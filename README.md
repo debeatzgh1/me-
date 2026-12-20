@@ -791,10 +791,6 @@
 </html>
 
 
-<!-- Elfsight Portfolio | Portfolio -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-c8b5bd3d-12c1-4531-9f1f-e354d2c51f79" data-elfsight-app-lazy></div>
-
 
 
 <html lang="en">
